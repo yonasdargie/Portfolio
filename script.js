@@ -1,4 +1,4 @@
-add // Yonas Dargie Tegegn: portfolio
+// Yonas Dargie Tegegn: portfolio
 // 1. draws the network cable, 2. runs the course filters, 3. copies the email address
 
 const stage = document.querySelector(".stage");
